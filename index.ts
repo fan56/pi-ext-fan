@@ -913,7 +913,10 @@ async function runCompanionOp(
 
 function getBuiltinAgentNames(): string[] {
   const dirs = [
-    "/Users/fliu56/.pi/agent/npm/node_modules/@tintinweb/pi-subagents/agents",
+    path.join(
+      os.homedir(),
+      ".pi/agent/npm/node_modules/@tintinweb/pi-subagents/agents",
+    ),
     path.join(os.homedir(), ".pi/agent/agents"),
     path.join(os.homedir(), ".agents"),
   ];

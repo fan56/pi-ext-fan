@@ -3,7 +3,7 @@
 ## 1. pi-ext-fan 完整路径
 
 ```
-/Users/fliu56/vcc-repo/sparkwit/pi/extension/pi-ext-fan/
+pi-ext-fan/
 ```
 
 目录内容：仅一个文件 `index.ts`（812 行，31KB）。**无 package.json**，无 node_modules，无子目录。

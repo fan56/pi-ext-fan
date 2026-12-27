@@ -206,10 +206,10 @@ authenticated against a stale credential and fails with `E401`.
 
 **Local development.** pi installs this package from the published npm
 version (`npm:@aiwayds/pi-ext-fan`), so edits inside this repo do **not**
-take effect immediately in a running session. To try local changes, install
-the absolute path of this checkout instead (e.g.
-`pi install /Users/fliu56/github/pi-ext-fan`), validate, then switch back
-to the npm source for everyday use.
+take effect immediately in a running session. Install from npm with
+`pi install npm:@aiwayds/pi-ext-fan`; to try local changes first, run
+`pi install .` from this repo root, validate, then switch back to the npm
+source for everyday use.
 
 ## License
 
